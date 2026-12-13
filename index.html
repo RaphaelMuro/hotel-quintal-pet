@@ -16,10 +16,13 @@
       property="og:description"
       content="Hotel, clubinho, banho e tosa e petshop. Duas unidades separadas por porte."
     />
-    <meta property="og:image" content="https://raphaelmuro.github.io/hotel-quintal-pet/img/hero.webp" />
+    <meta
+      property="og:image"
+      content="https://raphaelmuro.github.io/hotel-quintal-pet/img/hero.jpg"
+    />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="pt_BR" />
-    <link rel="icon" href="img/logo.webp" type="image/webp" />
+    <link rel="icon" href="img/logo.webp?v=2" type="image/webp" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -70,7 +73,7 @@
     <nav class="site-nav" aria-label="Principal">
       <div class="container">
         <a class="brand" href="#inicio"
-          ><img src="img/logo.webp" alt="" width="46" height="46" />Hotel
+          ><img src="img/logo.webp?v=2" alt="" width="46" height="46" />Hotel
           Quintal Pet</a
         >
         <div class="nav-links">
@@ -120,12 +123,14 @@
           </div>
         </div>
         <div class="hero-picture">
-          <img
-            src="img/hero.webp"
-            alt="Logo do Hotel Quintal Pet entre um buldogue francês e um border collie no gramado"
-            width="900"
-            height="506"
-          />
+          <picture
+            ><source srcset="img/hero.webp?v=2" type="image/webp" />
+            <img
+              src="img/hero.jpg?v=2"
+              alt="Logo do Hotel Quintal Pet entre um buldogue francês e um border collie no gramado"
+              width="900"
+              height="506"
+          /></picture>
           <p class="sticker">Mais que<br />um hotel,<br />uma família!</p>
         </div>
       </div>
@@ -430,43 +435,52 @@
           <h2>Nossos AUmigos</h2>
           <div class="gallery">
             <figure>
-              <img
-                src="img/goldens.webp"
-                alt="Dois golden retrievers sentados sorrindo"
-                width="600"
-                height="800"
-                loading="lazy"
-              />
+              <picture
+                ><source srcset="img/goldens.webp?v=2" type="image/webp" />
+                <img
+                  src="img/goldens.jpg?v=2"
+                  alt="Dois golden retrievers sentados sorrindo"
+                  width="600"
+                  height="800"
+              /></picture>
               <figcaption>Dupla dourada</figcaption>
             </figure>
             <figure>
-              <img
-                src="img/recreacao.webp"
-                alt="Golden retriever e beagle no espaço de recreação com brinquedos e bambolês"
-                width="600"
-                height="800"
-                loading="lazy"
-              />
+              <picture
+                ><source srcset="img/recreacao.webp?v=2" type="image/webp" />
+                <img
+                  src="img/recreacao.jpg?v=2"
+                  alt="Golden retriever e beagle no espaço de recreação com brinquedos e bambolês"
+                  width="600"
+                  height="800"
+                  loading="lazy"
+              /></picture>
               <figcaption>Recreação</figcaption>
             </figure>
             <figure>
-              <img
-                src="img/golden-sorrindo.webp"
-                alt="Golden retriever olhando para cima de boca aberta"
-                width="600"
-                height="800"
-                loading="lazy"
-              />
+              <picture
+                ><source
+                  srcset="img/golden-sorrindo.webp?v=2"
+                  type="image/webp" />
+                <img
+                  src="img/golden-sorrindo.jpg?v=2"
+                  alt="Golden retriever olhando para cima de boca aberta"
+                  width="600"
+                  height="800"
+                  loading="lazy"
+              /></picture>
               <figcaption>Dia aproveitado</figcaption>
             </figure>
             <figure>
-              <img
-                src="img/golden-close.webp"
-                alt="Close de um golden retriever com a língua de fora"
-                width="600"
-                height="800"
-                loading="lazy"
-              />
+              <picture
+                ><source srcset="img/golden-close.webp?v=2" type="image/webp" />
+                <img
+                  src="img/golden-close.jpg?v=2"
+                  alt="Close de um golden retriever com a língua de fora"
+                  width="600"
+                  height="800"
+                  loading="lazy"
+              /></picture>
               <figcaption>Satisfeito</figcaption>
             </figure>
           </div>

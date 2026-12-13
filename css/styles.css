@@ -33,6 +33,7 @@ body {
   overflow-x: clip;
 }
 
+picture,
 img {
   display: block;
   max-width: 100%;
